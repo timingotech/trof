@@ -2,8 +2,6 @@ import { Mail, Linkedin, Globe, Award, Users, Heart, Code, Lightbulb } from 'luc
 import Obi from '../assets/Obi.jpg';
 import Ifeanyi from '../assets/Ifeanyi.jpg';
 import Ridwan from '../assets/Ridwan_Oyenuga_Headshot.jpeg';
-import Henrietta from '../assets/Henrietta.jpeg';
-import Promise from '../assets/Promise-Lawson.jpeg';
 
 const TeamsPage = () => {
   const teamMembers = [
@@ -102,65 +100,6 @@ const TeamsPage = () => {
         twitter: "https://www.x.com/timilehin_dev",
         instagram: "https://www.instagram.com/timilehin_dev/"
       }
-    },
-    {
-      name: "Henrietta Tochukwu Ezema",
-      title: "Program Support and Reporting Officer",
-      subtitle: "Program Coordination, Data Systems & Impact Reporting",
-      image: Henrietta,
-      fullBio: "Henrietta serves as the Program Support and Reporting Officer at The Raymond Ofodu Foundation (TROF), where she plays a pivotal role in strengthening the foundation's operational structure, documentation systems, and impact reporting processes. With a strong orientation toward organization, accountability, and measurable impact, she ensures that TROF's community engagement initiatives are properly coordinated, documented, and tracked. She works at the intersection of program implementation and data management, transforming outreach activities into structured, reportable outcomes that enhance transparency, credibility, and funding readiness. In her role, Henrietta oversees beneficiary registration systems, maintains accurate program databases, and ensures comprehensive documentation of all foundation activities. She develops standardized templates for attendance tracking, reporting, and data monitoring, enabling the foundation to operate with efficiency and clarity. She is also responsible for preparing weekly and monthly impact reports, tracking performance against targets, and identifying operational gaps early. Through structured reporting and organized record-keeping, she supports management decision-making and strengthens TROF's institutional capacity. Henrietta is known for her attention to detail, proactive communication style, and ability to bring structure to fast-paced community initiatives, ensuring that every outreach effort is not only impactful on the ground but also measurable and sustainable in the long term. Her commitment to accountability and operational excellence directly supports TROF's mission in child protection, education, and community advocacy.",
-      specializations: [
-        "Program Coordination & Administrative Support",
-        "Monitoring & Evaluation (M&E) Support",
-        "Data Collection & Beneficiary Registration Systems",
-        "Impact Reporting (Weekly & Monthly Reporting)",
-        "Documentation & Digital Records Management",
-        "Performance Tracking & Target Monitoring",
-        "Volunteer Coordination & Team Support",
-        "Database Management (Excel & Google Sheets)",
-        "Structured Reporting & Template Development",
-        "Internal Communication & Follow-Up Systems",
-        "Community Outreach Support",
-        "Organizational Systems Development"
-      ],
-      achievements: [
-        "Leads program support and reporting operations at TROF",
-        "Designs and manages beneficiary registration and program databases",
-        "Develops standardized templates for documentation and impact reporting",
-        "Prepares weekly and monthly impact reports for management decisions",
-        "Strengthens operational systems that enhance transparency and accountability"
-      ]
-    },
-    {
-      name: "Promise Lawson",
-      title: "Graphic Designer, Content Writer & Social Media Manager",
-      subtitle: "Visual Branding, Storytelling & Digital Media Strategy",
-      image: Promise,
-      fullBio: "Promise Lawson is a highly creative and results-driven Graphic Designer and Social Media Manager with over six years of professional experience in visual design, branding, and digital media strategy. At The Raymond Ofodu Foundation (TROF), she is responsible for shaping the organization's visual identity and strengthening its digital presence through compelling storytelling and strategic content development. She brings a strong blend of design expertise and marketing insight to the foundation's communication efforts, with a background that spans print media, digital campaigns, brand development, and social media management. Promise has served in lead design and social media roles at organizations such as Sedar Homes Smart Developers and Cardinal Photos, while also managing freelance projects for multiple brands, consistently reflecting clarity, creativity, and alignment with brand voice and audience engagement strategies. She holds a Bachelor of Arts degree in History and International Studies from the University of Nigeria and has further strengthened her technical expertise through professional training in graphic design. At TROF, she leverages her strong visual communication skills to amplify community outreach initiatives, promote advocacy campaigns, and ensure that the foundation's mission is communicated with professionalism, creativity, and measurable impact.",
-      specializations: [
-        "Graphic Design (CorelDRAW, Adobe Photoshop, Adobe Illustrator)",
-        "Visual Branding & Identity Development",
-        "Typography & Layout Design",
-        "Photo Editing & Visual Enhancement",
-        "Print & Digital Media Design",
-        "Presentation Design (Microsoft PowerPoint)",
-        "Social Media Management & Page Growth",
-        "Digital Advertising Strategy",
-        "Content Writing & Copy Development",
-        "Audience Engagement & Brand Voice Alignment",
-        "Campaign Design & Execution",
-        "Content Strategy & Trend Analysis",
-        "Visual Storytelling & Strategic Communication",
-        "Creative Problem-Solving & Innovative Thinking",
-        "Team Collaboration & Project Management"
-      ],
-      achievements: [
-        "Over six years of professional experience in design and social media",
-        "Leads visual identity and digital presence for TROF",
-        "Successfully managed branding and campaigns across multiple industries",
-        "Served in lead design and social media roles at Sedar Homes Smart Developers and Cardinal Photos",
-        "Holds a B.A. in History and International Studies from the University of Nigeria"
-      ]
     },
   ];
 
